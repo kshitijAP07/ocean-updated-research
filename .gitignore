@@ -1,0 +1,57 @@
+# =================================
+# IGNORE SPECIFIC HEAVY FOLDERS
+# =================================
+data/
+opendrift.egg-info/
+opendrift_env/
+results/
+
+# =================================
+# PYTHON CACHE
+# =================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =================================
+# VIRTUAL ENVIRONMENTS
+# =================================
+env/
+venv/
+*.env
+
+# =================================
+# MODEL / LARGE FILE TYPES
+# =================================
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.nc
+*.npz
+*.npy
+*.pickle
+*.pkl
+
+# =================================
+# ONE DRIVE / WINDOWS EXTRA FILES
+# =================================
+Thumbs.db
+.DS_Store
+desktop.ini
+*.tmp
+~$*
+
+# =================================
+# JUPYTER NOTEBOOK CHECKPOINTS
+# =================================
+.ipynb_checkpoints/
+
+# =================================
+# PACKAGE BUILD ARTIFACTS
+# =================================
+*.egg-info/
+dist/
+build/
